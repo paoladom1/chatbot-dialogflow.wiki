@@ -1,6 +1,6 @@
 Welcome to the chatbot-dialogflow wiki!
 
-## Documentaciones realizadas sobre el proyecto _ChatBot Biblioteca UCA_.
+## Documentaciones realizadas del proyecto _ChatBot Biblioteca UCA_.
 * [Manual sobre el uso de DialogFlow para chat Bot de biblioteca, año 2020 ](https://chatbot-biblioteca.gitbook.io/manual-dialog/)
 * [Respuestas del Bot, año 2020](https://chatbot-biblioteca.gitbook.io/respuestas-del-chatbot/)
 
