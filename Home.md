@@ -1,6 +1,6 @@
 Welcome to the chatbot-dialogflow wiki!
 
-# Documentaciones del proyecto Chat Bot para la página web de la Biblioteca P. Florentino Idoate, S.J. 
+## Documentaciones del proyecto Chat Bot para la página web de la Biblioteca P. Florentino Idoate, S.J. 
 * [Manual sobre el uso de DialogFlow para chat Bot de biblioteca, año 2020 ](https://chatbot-biblioteca.gitbook.io/manual-dialog/)
 * [Respuestas del Bot, año 2020](https://chatbot-biblioteca.gitbook.io/respuestas-del-chatbot/)
 
