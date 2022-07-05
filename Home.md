@@ -1,9 +1,10 @@
 # **Proyecto: Chat Bot Biblioteca UCA.** :speech_balloon:
-El proyecto original consiste en un chat Bot básico, el cual fue desarrollado en Angular además de ocupar la herramienta de DialogFlow para su funcionamiento. Este chat, no va más allá de contestar preguntas simples utilizando una caja de texto y un botón de envío.
+El proyecto original era uno ya existente, el cual consistía en un chat básico desarrollado en angular y de origen open source, el cual reutilizaron, modificaron y adaptaron para permitir al usuario obtener información de la biblioteca de la Universidad José Simeón Cañas.
 
-Las mejoras que se realizaron al proyecto, fueron las siguientes:
+Se tomó y se reutilizó este proyecto, con el objetivo de realizarle las siguientes mejoras de funcionamiento:
 * Cambio en la interfaz del chat Bot.
 * Implementación de respuestas automatizadas para eventos y servicios que ofrece la biblioteca por medio de imágenes, cards y enlaces.
+
 
 <br>
 
