@@ -9,6 +9,7 @@ La integración de Dialogflow Messenger proporciona un cuadro de diálogo de cha
 </p>
 
 # Crear un proyecto
+
 Para usar los servicios que proporciona Google Cloud, se debe de crear un debes crear un proyecto. En él, se organizan todos tus recursos de Google Cloud. Un proyecto consta de un conjunto de colaboradores, API habilitadas (y otros recursos), herramientas de supervisión, datos de facturación y controles de autenticación y acceso. Puedes crear uno o varios proyectos y usarlos para organizar tus recursos de Google Cloud en una jerarquía de recursos. Cuando creas un proyecto, toma nota del ID del proyecto. Necesitarás este ID para realizar llamadas a la API. Para obtener más información sobre los proyectos, consulta la documentación del Administrador de recursos.
 
 La consola de Dialogflow ES (consulta la documentación, abre la consola) puede crear un proyecto básico de forma opcional cuando creas un agente. Si planeas usar tu proyecto para algo más que el acceso básico a una edición sin cargo o planeas usar la API, debes crear un proyecto con Google Cloud Console como se describe a continuación.
