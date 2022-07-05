@@ -34,9 +34,7 @@ Para configurar y habilitar Dialogflow Messenger, sigue estos pasos:
 12. Haz clic en Cerrar en el cuadro de diálogo de configuración.
 
 # Insercion
-Pega el código de inserción que copiaste antes en una página web de tu sitio web. Los elementos HTML `<script>` y    `<df-messenger>` deben estar en el elemento `<body>` de la página. Para generar diseños con capacidad de respuesta, agrega lo siguiente a tu página:
-
-`<meta name="viewport" content="width-device-width, initial-scale=1">`
+Pega el código de inserción que copiaste antes en una página web de tu sitio web. Los elementos HTML `<script>` y <br> `<df-messenger>` deben estar en el elemento `<body>` de la página. Para generar diseños con capacidad de respuesta, agrega lo siguiente a tu página: `<meta name="viewport" content="width-device-width, initial-scale=1">`
 
 ## Interacciones de la API 
 Si no usas una de las opciones de la integración, debes escribir el código que interactúa directamente con el usuario final. También debes interactuar directamente con la API de Dialogflow en cada turno de la conversación para enviar las expresiones del usuario final y recibir coincidencias de intent. En el siguiente diagrama, se muestra el flujo de procesamiento en el momento en el que se interactúa con la API.
