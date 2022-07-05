@@ -34,7 +34,7 @@ Para configurar y habilitar Dialogflow Messenger, sigue estos pasos:
 12. Haz clic en Cerrar en el cuadro de diálogo de configuración.
 
 # Insercion
-Pega el código de inserción que copiaste antes en una página web de tu sitio web. Los elementos HTML `<script>` y `<df-messenger>` deben estar en el elemento `<body>` de la página. Para generar diseños con capacidad de respuesta, agrega lo siguiente a tu página:
+Pega el código de inserción que copiaste antes en una página web de tu sitio web. Los elementos HTML `<script>` y    `<df-messenger>` deben estar en el elemento `<body>` de la página. Para generar diseños con capacidad de respuesta, agrega lo siguiente a tu página:
 
 `<meta name="viewport" content="width-device-width, initial-scale=1">`
 
@@ -45,4 +45,10 @@ Si no usas una de las opciones de la integración, debes escribir el código que
   <img width="920" height="381" src="https://user-images.githubusercontent.com/37200473/177248816-7e6dcb75-b52d-443c-9d02-6eadfc7fb685.png">
 </p>
 
+1. El usuario final escribe o dice una expresión.
+2. Tu servicio envía esta expresión del usuario final a Dialogflow en un mensaje de solicitud de detección de intent.
+3. Dialogflow le envía un mensaje de respuesta de intent de detección a tu servicio. Este mensaje contiene información sobre el intent coincidente, la acción, los parámetros y la respuesta definida para ese intent.
+4. El servicio realiza acciones según sea necesario, como consultas a las bases de datos o llamadas externas a la API.
+5. Tu servicio envía una respuesta al usuario final.
+6. El usuario final ve o escucha la respuesta.
 
