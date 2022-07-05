@@ -1,4 +1,4 @@
-# **Chat Bot Biblioteca UCA.** :speech_balloon:
+# **Proyecto: Chat Bot Biblioteca UCA.** :speech_balloon:
 El proyecto original consiste en un chat Bot básico, el cual fue desarrollado en Angular además de ocupar la herramienta de DialogFlow para su funcionamiento. Este chat, no va más allá de contestar preguntas simples utilizando una caja de texto y un botón de envío.
 
 Las mejoras que se realizaron al proyecto, fueron las siguientes:
