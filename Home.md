@@ -1,4 +1,11 @@
-Welcome to the chatbot-dialogflow wiki!
+El proyecto original consiste en un chat Bot básico, el cual fue desarrollado en Angular además de ocupar la herramienta de DialogFlow para su funcionamiento.
+Este chat, no va más allá de contestar preguntas simples utilizando una caja de texto y un botón de envío.
+
+Las mejoras que se realizaron al proyecto, fueron las siguientes:
+-Cambio en la interfaz del chat Bot.
+-Implementación de respuestas automatizadas para eventos y servicios que ofrece la biblioteca por medio de imágenes, cards y enlaces.
+
+
 
 ## Documentaciones realizadas del proyecto _ChatBot Biblioteca UCA_.
 * [Manual sobre el uso de DialogFlow para chat Bot de biblioteca, año 2020 ](https://chatbot-biblioteca.gitbook.io/manual-dialog/)
