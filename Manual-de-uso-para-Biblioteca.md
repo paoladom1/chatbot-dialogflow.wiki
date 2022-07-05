@@ -50,3 +50,20 @@ Si no usas una de las opciones de la integración, debes escribir el código que
 5. Tu servicio envía una respuesta al usuario final.
 6. El usuario final ve o escucha la respuesta.
 
+# Compilar un agente desde cero mediante el uso de las recomendaciones 
+En este instructivo, se explica el proceso de compilación de un agente desde cero de acuerdo con las recomendaciones del diseño de conversaciones. Usamos la mayoría de las características y los componentes de Dialogflow con el fin de compilar un agente que pueda proporcionar los servicios que aparecen a continuación para una tienda de bicicletas:
+
+* Contarle al usuario las horas de operación.
+* Programar citas.
+
+Las lecciones del instructivo incluyen lo siguiente:
+
+* Cómo usar Dialogflow para compilar un agente de trabajo desde cero.
+* Cómo comprender y aplicar las recomendaciones del diseño de conversaciones.
+* Cómo integrar un agente en la API del Calendario de Google.
+
+<p align="center">
+  <img width="721" height="515" src="https://user-images.githubusercontent.com/37200473/177249733-1f862156-72b7-4ad4-9a25-d39bfb65cd5b.png">
+</p>
+
+
