@@ -3,7 +3,7 @@ El proyecto original era uno ya existente, el cual consistía en un chat básico
 
 Se tomó y se reutilizó este proyecto, con el objetivo de realizarle las siguientes mejoras de funcionamiento:
 * Cambio en la interfaz del chat Bot.
-* Implementación de respuestas automatizadas para eventos y servicios que ofrece la biblioteca por medio de imágenes, cards y enlaces.
+* Implementación de respuestas automatizadas para eventos y servicios que ofrece la biblioteca por medio de imágenes y enlaces.
 
 
 <br>
