@@ -67,4 +67,62 @@ Las lecciones del instructivo incluyen lo siguiente:
   <img width="721" height="515" src="https://user-images.githubusercontent.com/37200473/177249733-1f862156-72b7-4ad4-9a25-d39bfb65cd5b.png">
 </p>
 
+# Mensajes de respuesta enriquecida. 
+Muchas de las plataformas de integración admiten mensajes de respuesta enriquecida específicos de las plataformas. Estos mensajes se pueden usar para proporcionar al usuario final más que solo respuestas de texto. Existe una variedad de tipos de respuestas para elegir. Por ejemplo, puedes mostrar imágenes, reproducir audio o proporcionar botones. Cada plataforma admite un subconjunto de los tipos de respuesta disponibles.
+
+## ¿Dónde encontrar estos datos?
+Cuando compilas un agente, es más común usar la consola de Dialogflow ES (consulta la documentación, abre consola). En las instrucciones que se detallan a continuación, nos enfocaremos en el uso de la consola. Para acceder a los datos de respuesta del intent, sigue estos pasos:
+
+1. Ve a la [consola de Dialogflow ES](https://dialogflow.cloud.google.com/)
+2. Selecciona un agente.
+3. En el menú de la barra lateral izquierda, selecciona Intents.
+4. Selecciona un intent.
+5. Desplázate hacia abajo hasta la sección Respuestas.
+
+Si compilas un agente con la API en lugar de la consola, consulta la referencia de los intents. Los nombres de los campos de la API son similares a los de la consola. En las instrucciones que se detallan continuación, se resaltan las diferencias importantes entre la consola y la API.
+
+# Agrega mensajes de respuesta enriquecida.
+La sección Responses (Respuestas) tiene pestañas para cada plataforma, entre las que se incluye una default (predeterminada). Puedes definir respuestas para la plataforma predeterminada, que se pueden usar en todas las plataformas.
+
+<p align="center">
+  <img width="720" height="324" src="https://user-images.githubusercontent.com/37200473/177456640-ee6e4948-b914-41b9-8edf-15e5b9b59b5e.png">
+</p>
+
+Puedes definir respuestas para las pestañas específicas de las plataformas, que solo funcionan en las plataformas correspondientes. También puedes usar las respuestas predeterminadas de una plataforma específica, para que no tengas que crear respuestas de texto duplicadas en todas las plataformas.
+
+<p align="center">
+  <img width="455" height="487" src="https://user-images.githubusercontent.com/37200473/177457094-1c1ed7ca-1552-46bc-8233-07fb89a25960.png">
+</p>
+
+## Sigue estos pasos para agregar mensajes de respuesta enriquecida:
+
+1. Selecciona la pestaña de la plataforma que deseas. Si no se muestra la pestaña de la plataforma deseada, haz clic en el botón agregar add y selecciónala.
+2. Haz clic en el botón Add Responses (Agregar respuestas). Aparecerá un menú desplegable en el que se muestran los tipos de respuestas que admite la plataforma.
+3. Elige el tipo de respuesta. Estos se describen a continuación.
+4. Ingresa los campos para el tipo de respuesta seleccionado.
+5. Agrega más respuestas y pestañas de plataforma, según sea necesario. Puedes agregar hasta 10 mensajes ordenados en cada pestaña.
+6. Haz clic en Guardar.
+
+Puedes usar las referencias de parámetros en las respuestas para hacer referencia a los parámetros proporcionados por el usuario final o los eventos del entorno de ejecución.
+
+### Respuestas de texto
+De forma predeterminada, las respuestas de texto le envían una respuesta en forma de texto al usuario final.
+
+Si el texto a voz está habilitado para un agente o lo piden las solicitudes de intents de detección, el texto proporcionado se usa a fin de sintetizar la voz y reproducir el audio. En este caso, en el texto proporcionado, se puede usar el lenguaje de marcación de síntesis de voz (SSML) de forma opcional.
+
+Los campos son los siguientes:<br>
+* Lista de texto o entradas SSML.
+* Cuando ingreses una respuesta, presiona Mayúsculas + Intro para ingresar una línea nueva o solo Intro para ingresar otra respuesta de texto.
+
+Se aplica la siguiente limitación:
+* Máximo de 300 entradas de texto por respuesta de texto.
+* Respuestas de imagen.
+
+Las respuestas de imagen envían una imagen al usuario final. Tienen los siguientes campos:
+
+* URL de acceso público de la imagen
+
+
+
+
 
