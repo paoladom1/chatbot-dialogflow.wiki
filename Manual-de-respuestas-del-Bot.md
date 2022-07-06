@@ -37,8 +37,10 @@ Esto como parte de mantener una conversación plena con el usuario y que pueda s
 Como parte de la mejora principal que se planteó para desarrollar el proyecto era que este sirviera como medio informativo ante eventos que la biblioteca proporcione los cuales para la mayoría de los estudiantes son desconocidos. Es por ello que se añadieron preguntas y respuestas de índole informativa y que también este tuviera una dinámica diferente para llamar la atención del usuario. 
 
 Las nuevas respuestas del Bot, son las siguientes:
+
 ## Respuesta por botón.
 >Detalle de eventos proporcionados por la Biblioteca UCA.
+
 <p align="center">
   <img width="300" height="520" src="https://user-images.githubusercontent.com/37200473/177465472-77e583d3-02d7-47ba-9bce-e570d9e7bc89.png">
 </p>
@@ -58,9 +60,61 @@ Como parte de las nuevas preguntas/respuestas se añadieron nuevas opciones sobr
 </p>
 
 
+## Respuesta tipo información.
+>Consulta de eventos específicos.
+
+Como ejemplo, se configuró por medio de Dialogflow para dar información sobre el evento de Tertulias donde este responde a 3 tipos de preguntas y este lo muestra de manera ordenada conforme a la información que esté compartida por parte de la biblioteca.
+
+* **Tertulias:**
+<p align="center">
+  <img width="300" height="520" src="https://user-images.githubusercontent.com/37200473/177466878-7d739b7e-492f-4b90-aaca-a11116ce40b5.png">
+</p>
+
+<p align="center">
+  <img width="570" height="170" src="https://user-images.githubusercontent.com/37200473/177466988-2f5e0cdb-92b2-419b-b42f-daec605ff762.png">
+</p>
+
+* **Agenda Cultural:**
+<p align="center">
+  <img width="300" height="520" src="https://user-images.githubusercontent.com/37200473/177467219-1ab68091-0960-48f4-a1db-8cfa34129305.png">
+</p>
+
+Consulta de eventos durante los meses del año:
+<p align="center">
+  <img width="560" height="190" src="https://user-images.githubusercontent.com/37200473/177467311-89ad8c6b-b0d3-4943-901f-df024c7b9458.png">
+</p>
 
 
+## Respuesta por imagen.
+Para este ejemplo se logró consolidar la información compartida para el mes de enero y dialogflow está configurado para proporcionar eventos de 3 meses del año tales como enero, abril y junio.
 
-* Respuesta tipo información.
-* Respuesta por imagen.
+<p align="center">
+  <img width="545" height="149" src="https://user-images.githubusercontent.com/37200473/177467801-b5ef5b6a-009b-440d-860d-03569c9fc256.png">
+</p>
 
+* **Para los eventos enero 2022:**
+<p align="center">
+  <img width="300" height="520" src="https://user-images.githubusercontent.com/37200473/177468102-b0f8f410-a4c8-4e87-b62d-a77ca60c25d6.png">
+</p>
+
+<p align="center">
+  <img width="545" height="149" src="https://user-images.githubusercontent.com/37200473/177468243-540a2c6f-7f33-4a21-91a6-ea486fdf0e74.png">
+</p>
+
+## Despedida
+Se configuró la opción de dejar de seguir consultando en el chat Bot implementando la opción de continuar y luego escribir la opción de ya no querer seguir consultando nada.
+
+<p align="center">
+  <img width="300" height="520" src="https://user-images.githubusercontent.com/37200473/177468488-380b84e2-a323-4c60-9382-3aa3d8c0952e.png">
+</p>
+
+**Posibles respuestas del usuario configuradas en DialogFlow, cuando este quiere seguir consultando los eventos de la biblioteca.**
+
+<p align="center">
+  <img width="570" height="190" src="https://user-images.githubusercontent.com/37200473/177468643-a8b53c7a-98c2-429f-a8c9-b99a0869e440.png">
+</p>
+
+**Posibles respuestas del usuario configuradas en DialogFlow, cuando este ya no quiere seguir consultando los eventos de la biblioteca.**
+<p align="center">
+  <img width="545" height="149" src="https://user-images.githubusercontent.com/37200473/177468657-f8c3f71e-9bec-47fd-bf41-103891f8a798.png">
+</p>
