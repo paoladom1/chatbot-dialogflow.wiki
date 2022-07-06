@@ -15,5 +15,5 @@ Se tomó y se reutilizó este proyecto, con el objetivo de realizarle las siguie
 
 ***
 
-* :books: [Manual de uso sobre DialogFlow Messenger, para Chat Bot de Biblioteca - año 2022](https://github.com/paoladom1/chatbot-dialogflow/wiki/Manual-de-uso-sobre-DialogFlow-Messenger-para-Biblioteca)
+* :books: [Manual de uso sobre DialogFlow Messenger, para Chat Bot de Biblioteca - año 2022](https://github.com/paoladom1/chatbot-dialogflow/wiki/Manual-de-uso-sobre-DialogFlow-Messenger,-para-chat-Bot-de-Biblioteca)
 * :books: [Respuestas del Bot - año 2022](https://github.com/paoladom1/chatbot-dialogflow/wiki/Respuestas-del-bot%F0%9F%92%BB%F0%9F%93%A3)
