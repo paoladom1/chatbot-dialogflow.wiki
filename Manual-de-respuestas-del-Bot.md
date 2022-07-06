@@ -52,15 +52,11 @@ Por medio de Dialogflow se realizaron las configuraciones ante preguntas frecuen
 Como parte de las nuevas preguntas/respuestas se añadieron nuevas opciones sobre los eventos principales que proporciona la Biblioteca, donde cada una redirige hacia los enlaces informativos compartidos por la biblioteca como se detallan a continuación:
 
 <p align="center">
+  <img width="561" height="300" src="https://user-images.githubusercontent.com/37200473/177465890-8091171d-2c55-4ac8-a8ed-7118152f40fe.png">
   <img width="561" height="300" src="https://user-images.githubusercontent.com/37200473/177465906-14939204-ea4c-48cb-9a24-6a4272b95b02.png">
   <img width="561" height="300" src="https://user-images.githubusercontent.com/37200473/177465919-adbd3aaa-c93c-48a5-88d7-a6a751fd04c6.png">
 </p>
 
-<p align="center">
-  <img width="561" height="300" src="https://user-images.githubusercontent.com/37200473/177465890-8091171d-2c55-4ac8-a8ed-7118152f40fe.png">
-  
-</p>
-![image](https://user-images.githubusercontent.com/37200473/177465890-8091171d-2c55-4ac8-a8ed-7118152f40fe.png)
 
 
 
